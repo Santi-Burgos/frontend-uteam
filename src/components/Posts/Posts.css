@@ -1,0 +1,14 @@
+.create-post-btn {
+  margin: 10px 0;
+  padding: 10px;
+  cursor: pointer;
+  background-color: var(--dark-blue);
+  border: 1px solid var(--cyan);
+  color: var(--white);
+  border-radius: 4px;
+}
+
+.create-post-btn:hover {
+  background-color: var(--cyan);
+  border: var(--dark-blue);
+}
